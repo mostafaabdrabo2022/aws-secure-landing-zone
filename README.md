@@ -173,7 +173,7 @@ To prevent unexpected cloud expenditures and maintain financial governance, AWS 
 
 1. **Budget Configuration:**
     * **Budget Name:** `DEPI Project - Free tier budget`
-    * **Budget Amount:** `$30.00` Monthly limit.
+    * **Budget Amount:** `$75.00` Monthly limit.
     * **Tracking:** Monitors actual costs vs. forecasted expenses in primary billing view.
 
 2. **Alert Mechanisms:**
