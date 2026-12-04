@@ -74,7 +74,7 @@ This is called out explicitly so the reader knows what is built versus designed.
 
 ## 📐 Architecture
 
-![Architecture Diagram]()
+![Architecture Diagram](/docs/architecture.svg)
 
 **Flow:**
 1. Users sign in with **IAM users protected by MFA**.
