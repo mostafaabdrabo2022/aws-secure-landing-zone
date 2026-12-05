@@ -822,6 +822,7 @@ python3 -m venv venv
 source venv/bin/activate
 pip install --upgrade pip
 pip install flask psycopg2-binary gunicorn
+sudo dnf install -y postgresql15
 ```
 
 ---
@@ -955,7 +956,7 @@ nano style.css
 Export your secure Amazon RDS PostgreSQL connection string as an environment variable, ensure your virtual environment is active, and launch the application using Gunicorn bound to port `8080` (matched with your ALB Target Group):
 
 ```bash
-export DATABASE_URL="postgresql://postgres:YOUR_DB_PASSWORD@YOUR_RDS_ENDPOINT:5432/postgres"
+export DATABASE_URL="postgresql://postgres:YOUR_DB_PASSWORD@YOUR_RDS_ENDPOINT/postgres" && python3 -c "import app; print('Tables Created Successfully')"
 source venv/bin/activate
 gunicorn -w 4 -b 0.0.0.0:8080 app:app
 ```
