@@ -892,7 +892,7 @@ nano index.html
 Create and edit the dashboard page:
 
 ```bash
-nano app.html
+nano app.js
 ```
 
 *(Paste the HTML code from `/rehlti-app/static/app.js`, save with `Ctrl + O` -> `Enter`, and exit with `Ctrl + X`)*
@@ -902,7 +902,7 @@ nano app.html
 Create and edit the dashboard page:
 
 ```bash
-nano style.html
+nano style.css
 ```
 
 *(Paste the HTML code from `/rehlti-app/static/syle.css`, save with `Ctrl + O` -> `Enter`, and exit with `Ctrl + X`)*
@@ -943,7 +943,7 @@ nano dashboard.html
 Create and edit the dashboard page:
 
 ```bash
-nano style.html
+nano style.css
 ```
 
 *(Paste the HTML code from `/rehlti-app/admin/syle.css`, save with `Ctrl + O` -> `Enter`, and exit with `Ctrl + X`)*
